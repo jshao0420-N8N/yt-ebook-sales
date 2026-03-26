@@ -1,0 +1,12 @@
+{
+  "name": "yt-ebook-sales",
+  "version": "1.0.0",
+  "description": "YouTube 音樂頻道被動收入攻略 - 銷售頁",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
